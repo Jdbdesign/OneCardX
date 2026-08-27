@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+/* === Design Tokens === */
+:root {
+  --primary: #7C3AED;
+  --primary-hover: #6D28D9;
+  --on-primary: #ffffff;
+  --ink: #111111;
+  --body: #4B5563;
+  --mute: #8A8F98;
+  --hairline: #EAEAEA;
+  --canvas: #ffffff;
+  --canvas-soft: #F7F7F7;
+  --success: #16A34A;
+  --chip-bg: #F3E8FF;
+
+  /* Fluid Typography */
+  --display-xl: clamp(2rem, 1.1rem + 4.2vw, 3.5rem);
+  --display-lg: clamp(1.75rem, 1.2rem + 2.5vw, 2.75rem);
+  --body-lg: clamp(1rem, 0.92rem + 0.3vw, 1.1875rem);
+  --body-md: clamp(0.9375rem, 0.9rem + 0.1vw, 1rem);
+  --caption: clamp(0.6875rem, 0.65rem + 0.1vw, 0.75rem);
+  --button-lg: clamp(0.9375rem, 0.9rem + 0.1vw, 1rem);
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-mute: var(--mute);
+  --color-hairline: var(--hairline);
+  --color-canvas: var(--canvas);
+  --color-canvas-soft: var(--canvas-soft);
+  --color-success: var(--success);
+  --color-chip-bg: var(--chip-bg);
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--body);
+}
+
+/* Fluid type utility classes */
+.text-display-xl {
+  font-size: var(--display-xl);
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.text-display-lg {
+  font-size: var(--display-lg);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.text-body-lg {
+  font-size: var(--body-lg);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: var(--body-md);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.text-caption {
+  font-size: var(--caption);
+  line-height: 1.5;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.text-button-lg {
+  font-size: var(--button-lg);
+  line-height: 1;
+  font-weight: 500;
+}
